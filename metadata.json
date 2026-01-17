@@ -1,0 +1,7 @@
+{
+  "name": "小学三年级金牌学习助手 (Grade 3 Study Assistant)",
+  "description": "一个专为小学三年级学生设计的全方位交互式学习平台，涵盖语文、数学、英语三大核心学科，支持基础与拔高双重模式，并具备智能练习打分与激励系统。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
